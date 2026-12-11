@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CyberKawach | Offensive Security & VAPT</title>
+  <meta name="description" content="CyberKawach breaks into your web, mobile, API and cloud assets before attackers do. Expert-led penetration testing with audit-ready reports and fixes your developers can ship.">
+  <meta property="og:title" content="CyberKawach | Offensive Security & VAPT">
+  <meta property="og:description" content="We think like attackers so you don't have to meet one. Expert-led VAPT for web, mobile, API, cloud and network.">
+  <meta name="theme-color" content="#060a14">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="brand" href="#top" aria-label="CyberKawach home">
+        <img src="assets/logo.svg" alt="" width="34" height="34">
+        <span>Cyber<b>Kawach</b></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#industries">Industries</a></li>
+        <li><a href="#compliance">Compliance</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a class="btn btn-sm" href="#contact">Talk to an expert</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div>
+          <p class="pill"><span class="dot"></span>Offensive security · Made in India</p>
+          <h1>Break in<br><span class="grad">before they do.</span></h1>
+          <p class="lead">We attack your apps, APIs and cloud the way real adversaries would, then hand your developers exactly what to fix. Fewer surprises in production. Faster sign-off from auditors.</p>
+          <div class="cta-row">
+            <a class="btn btn-lg" href="#contact">Get a free scoping call →</a>
+            <a class="btn btn-ghost btn-lg" href="#services">See what we test</a>
+          </div>
+        </div>
+
+        <div class="terminal" aria-label="Example attack chain">
+          <div class="term-bar"><i></i><i></i><i></i><span>kawach@redteam:~</span><em><b></b>LIVE</em></div>
+          <div class="term-body">
+            <p><span class="p">$</span> recon --target app.client.in</p>
+            <p class="m">→ mapping endpoints, subdomains &amp; exposed panels</p>
+            <p><span class="p">$</span> exploit --chain</p>
+            <p><span class="tag crit">CRIT</span> IDOR on /api/v2/orders → read any customer's data</p>
+            <p><span class="tag high">HIGH</span> JWT not verified on refresh token</p>
+            <p><span class="tag med">MED</span> Rate limit missing on OTP verify</p>
+            <p><span class="p">$</span> report --fix-guidance</p>
+            <p class="ok">✓ Fixes verified · closure report issued<span class="cursor"></span></p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- FRAMEWORK STRIP -->
+    <div class="marquee" aria-label="Frameworks we map findings to">
+      <div class="marquee-track">
+        <span>OWASP Top 10</span><span>OWASP API Top 10</span><span>OWASP MASVS</span><span>CERT-In</span><span>RBI</span><span>SEBI CSCRF</span><span>ISO 27001</span><span>PCI DSS</span><span>DPDP Act 2023</span><span>SOC 2</span><span>NIST</span><span>CVSS</span>
+        <span aria-hidden="true">OWASP Top 10</span><span aria-hidden="true">OWASP API Top 10</span><span aria-hidden="true">OWASP MASVS</span><span aria-hidden="true">CERT-In</span><span aria-hidden="true">RBI</span><span aria-hidden="true">SEBI CSCRF</span><span aria-hidden="true">ISO 27001</span><span aria-hidden="true">PCI DSS</span><span aria-hidden="true">DPDP Act 2023</span><span aria-hidden="true">SOC 2</span><span aria-hidden="true">NIST</span><span aria-hidden="true">CVSS</span>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <p class="eyebrow">// What we break</p>
+        <h2>Every door an attacker would try.</h2>
+        <p class="section-lead">One team for your entire attack surface, from the first line of code to the production cloud.</p>
+
+        <div class="cards">
+          <article class="card">
+            <div class="ico">⌘</div>
+            <h3>Web Application Pentest</h3>
+            <p>Auth bypass, injection, broken access control and the business-logic flaws scanners never find.</p>
+          </article>
+          <article class="card">
+            <div class="ico">▣</div>
+            <h3>Mobile App Security</h3>
+            <p>Android and iOS: reverse engineering, insecure storage, SSL pinning bypass, root/jailbreak checks.</p>
+          </article>
+          <article class="card">
+            <div class="ico">{ }</div>
+            <h3>API Security Testing</h3>
+            <p>REST and GraphQL. BOLA/IDOR, broken auth, mass assignment, rate limits and data over-exposure.</p>
+          </article>
+          <article class="card">
+            <div class="ico">☁</div>
+            <h3>Cloud Security Review</h3>
+            <p>AWS, Azure and GCP: misconfigured IAM, public buckets, exposed keys and risky network paths.</p>
+          </article>
+          <article class="card">
+            <div class="ico">⌁</div>
+            <h3>Network Pentest</h3>
+            <p>External and internal infrastructure, exposed services, weak configurations and lateral movement.</p>
+          </article>
+          <article class="card">
+            <div class="ico">&lt;/&gt;</div>
+            <h3>Secure Code Review</h3>
+            <p>Manual and SAST-assisted review that pinpoints the vulnerable line and shows the secure fix.</p>
+          </article>
+          <article class="card">
+            <div class="ico">⚙</div>
+            <h3>Configuration Audit</h3>
+            <p>Hardening review of servers, databases, firewalls and devices against industry benchmarks.</p>
+          </article>
+          <article class="card">
+            <div class="ico">✓</div>
+            <h3>Compliance-Driven Audits</h3>
+            <p>Security assessments scoped for RBI, SEBI, ISO 27001, PCI DSS and CERT-In requirements.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+    <section class="section alt" id="approach">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">// Why teams choose us</p>
+          <h2>Not another scanner report.</h2>
+          <p class="section-lead">Automated tools find the obvious. Breaches come from what they miss. Here is what you get instead.</p>
+        </div>
+        <div class="features">
+          <div class="feature">
+            <h3><span>01</span>Attacker mindset, not checklists</h3>
+            <p>We chain small weaknesses into real breaches, the way an actual adversary would.</p>
+          </div>
+          <div class="feature">
+            <h3><span>02</span>Zero false-positive noise</h3>
+            <p>Every finding is manually verified with a working proof of concept. Your team only fixes what's real.</p>
+          </div>
+          <div class="feature">
+            <h3><span>03</span>Fixes developers can ship</h3>
+            <p>Clear reproduction steps and code-level guidance, plus direct access to the tester who found it.</p>
+          </div>
+          <div class="feature">
+            <h3><span>04</span>Retest included</h3>
+            <p>We verify every fix and close the loop with a clean final report your auditors can sign off.</p>
+          </div>
+          <div class="feature">
+            <h3><span>05</span>Safe by design</h3>
+            <p>Agreed testing windows and strict rules of engagement. No downtime, no surprises in production.</p>
+          </div>
+          <div class="feature">
+            <h3><span>06</span>Your data stays yours</h3>
+            <p>Evidence is minimal, encrypted, kept in India and securely destroyed when the engagement ends.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">// How it works</p>
+        <h2>From kick-off to clean report.</h2>
+        <ol class="steps">
+          <li><b>Scope</b><span>A short call to map your assets, risks and deadlines.</span></li>
+          <li><b>Attack</b><span>Hands-on testing in an agreed window, with live alerts for criticals.</span></li>
+          <li><b>Report</b><span>Prioritised findings, proof of concept and fix guidance.</span></li>
+          <li><b>Retest</b><span>We confirm your fixes and issue the final closure report.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- INDUSTRIES -->
+    <section class="section alt" id="industries">
+      <div class="container">
+        <p class="eyebrow">// Who we protect</p>
+        <h2>Built for teams that can't afford a breach.</h2>
+        <div class="cards cards-4">
+          <article class="card industry">
+            <h3>Banking &amp; Fintech</h3>
+            <p>Payments, lending and trading apps under RBI, SEBI and PCI DSS scrutiny.</p>
+            <div class="chips"><span>RBI</span><span>SEBI</span><span>PCI DSS</span></div>
+          </article>
+          <article class="card industry">
+            <h3>SaaS &amp; Startups</h3>
+            <p>Pass enterprise security reviews and SOC 2 questionnaires without slowing releases.</p>
+            <div class="chips"><span>SOC 2</span><span>ISO 27001</span></div>
+          </article>
+          <article class="card industry">
+            <h3>E-commerce &amp; D2C</h3>
+            <p>Protect customer accounts, payments and order data from fraud and takeover.</p>
+            <div class="chips"><span>PCI DSS</span><span>DPDP</span></div>
+          </article>
+          <article class="card industry">
+            <h3>Healthcare &amp; Government</h3>
+            <p>Sensitive citizen and patient data secured to regulatory standards.</p>
+            <div class="chips"><span>CERT-In</span><span>DPDP</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPLIANCE -->
+    <section class="section" id="compliance">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">// Audit-ready</p>
+          <h2>One test. Every auditor covered.</h2>
+          <p class="section-lead">Findings are mapped to the frameworks you answer to, so the same report works for your regulator, your enterprise customers and your board.</p>
+          <a class="btn btn-ghost" href="#contact">Ask for a sample report →</a>
+        </div>
+        <div class="fw-grid">
+          <div><b>CERT-In</b><span>Audit guidelines</span></div>
+          <div><b>RBI</b><span>Banks &amp; NBFCs</span></div>
+          <div><b>SEBI CSCRF</b><span>Capital markets</span></div>
+          <div><b>ISO 27001</b><span>ISMS controls</span></div>
+          <div><b>PCI DSS</b><span>Card payments</span></div>
+          <div><b>DPDP 2023</b><span>Personal data</span></div>
+          <div><b>SOC 2</b><span>SaaS trust</span></div>
+          <div><b>OWASP</b><span>Web, API &amp; mobile</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section alt" id="faq">
+      <div class="container narrow">
+        <p class="eyebrow">// FAQ</p>
+        <h2>Questions, answered.</h2>
+        <details><summary>How long does a pentest take?</summary><p>Most web or API assessments take 1–2 weeks of testing. We share an exact timeline after the scoping call.</p></details>
+        <details><summary>Will testing break production?</summary><p>No. We test in agreed windows, avoid destructive actions and can work on staging if you prefer. Anything risky needs your written go-ahead.</p></details>
+        <details><summary>How is this different from an automated scan?</summary><p>Scanners flag known patterns and produce noise. We manually exploit logic flaws, chain vulnerabilities and prove real impact, with no false positives.</p></details>
+        <details><summary>Is the retest really free?</summary><p>Yes. One round of revalidation is included, so you get a final report showing every issue closed.</p></details>
+        <details><summary>Can the report be used for compliance?</summary><p>Yes. Reports map findings to OWASP, CVSS and the regulatory framework you need, ready for auditors.</p></details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-band" id="contact">
+      <div class="container contact">
+        <p class="eyebrow">// Contact</p>
+        <h2>Find out what an attacker would find.</h2>
+        <p>Tell us what you want tested. We'll reply with a proposed scope, timeline and quote.</p>
+        <a class="btn btn-lg" href="mailto:admin@cyberkawach.tech">admin@cyberkawach.tech</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="28" height="28"><span>Cyber<b>Kawach</b></span></a>
+      <p>© <span id="year">2026</span> CyberKawach. All rights reserved.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
