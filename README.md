@@ -14,10 +14,10 @@ python3 -m http.server 8080
 ## Structure
 
 ```
-index.html      page content (services, process, why us, standards, FAQ, contact)
+index.html      page content (services, process, why us, Virtual Plumber, standards, FAQ, contact)
 css/style.css   styles (colour tokens at the top)
 js/main.js      mobile menu, active nav link, contact form (opens a pre-filled email)
-assets/         logo and favicon
+assets/         logo, favicon and the Virtual Plumber screenshot
 ```
 
 ## Deploy

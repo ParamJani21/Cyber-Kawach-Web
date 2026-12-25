@@ -29,6 +29,7 @@
       <ul id="nav-menu" class="nav-menu">
         <li><a href="#services">Services</a></li>
         <li><a href="#approach">Approach</a></li>
+        <li><a href="#virtual-plumber">Virtual Plumber</a></li>
         <li><a href="#industries">Industries</a></li>
         <li><a href="#compliance">Compliance</a></li>
         <li><a href="#faq">FAQ</a></li>
@@ -180,8 +181,55 @@
       </div>
     </section>
 
+    <!-- VIRTUAL PLUMBER -->
+    <section class="section alt" id="virtual-plumber">
+      <div class="container">
+        <div class="tool-intro">
+          <div>
+            <p class="eyebrow">// Our own tool</p>
+            <h2>Virtual Plumber stops leaks between pentests.</h2>
+            <p class="section-lead">A pentest shows where you stand today. Your developers ship new code tomorrow. Virtual Plumber checks every GitHub pull request for risky code, vulnerable packages and exposed secrets.</p>
+            <div class="cta-row">
+              <a class="btn" href="mailto:admin@cyberkawach.tech?subject=Virtual%20Plumber%20demo">Ask for a demo →</a>
+              <a class="btn btn-ghost" href="https://github.com/ParamJani21/Virtual_Plumber" target="_blank" rel="noopener">View on GitHub</a>
+            </div>
+          </div>
+          <figure class="shot">
+            <img src="assets/virtual-plumber.jpg" width="1480" height="656" loading="lazy" alt="Virtual Plumber dashboard with open vulnerabilities by severity, the most severe repositories and findings per day">
+            <figcaption>The dashboard, shown with demo data</figcaption>
+          </figure>
+        </div>
+        <div class="features features-3">
+          <div class="feature">
+            <h3>Checks every pull request</h3>
+            <p>New critical or high findings fail the check on GitHub, before the code is merged.</p>
+          </div>
+          <div class="feature">
+            <h3>Three scanners, one list</h3>
+            <p>OpenGrep for code, Trivy for packages and TruffleHog for secrets, with one task per fix.</p>
+          </div>
+          <div class="feature">
+            <h3>Runs on your own server</h3>
+            <p>You host it, so your code does not come to us. It needs no public address.</p>
+          </div>
+          <div class="feature">
+            <h3>Follows each fix</h3>
+            <p>Owners, deadlines and accepted risks. A problem closes when a new scan no longer finds it.</p>
+          </div>
+          <div class="feature">
+            <h3>Knows your packages</h3>
+            <p>A searchable SBOM of all repositories, with export as CycloneDX or CSV.</p>
+          </div>
+          <div class="feature">
+            <h3>Collects audit evidence</h3>
+            <p>A report with the records that support SOC 2 and ISO 27001 controls.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- INDUSTRIES -->
-    <section class="section alt" id="industries">
+    <section class="section" id="industries">
       <div class="container">
         <p class="eyebrow">// Who we protect</p>
         <h2>Built for teams that can't afford a breach.</h2>
@@ -211,7 +259,7 @@
     </section>
 
     <!-- COMPLIANCE -->
-    <section class="section" id="compliance">
+    <section class="section alt" id="compliance">
       <div class="container split">
         <div>
           <p class="eyebrow">// Audit-ready</p>
@@ -233,13 +281,14 @@
     </section>
 
     <!-- FAQ -->
-    <section class="section alt" id="faq">
+    <section class="section" id="faq">
       <div class="container narrow">
         <p class="eyebrow">// FAQ</p>
         <h2>Questions, answered.</h2>
         <details><summary>How long does a pentest take?</summary><p>Most web or API assessments take 1–2 weeks of testing. We share an exact timeline after the scoping call.</p></details>
         <details><summary>Will testing break production?</summary><p>No. We test in agreed windows, avoid destructive actions and can work on staging if you prefer. Anything risky needs your written go-ahead.</p></details>
         <details><summary>How is this different from an automated scan?</summary><p>Scanners flag known patterns and produce noise. We manually exploit logic flaws, chain vulnerabilities and prove real impact, with no false positives.</p></details>
+        <details><summary>Does Virtual Plumber replace a pentest?</summary><p>No. It catches known problems in new code, packages and secrets every day. A pentest finds the logic flaws and attack chains that no scanner sees. They work best together.</p></details>
         <details><summary>Is the retest really free?</summary><p>Yes. One round of revalidation is included, so you get a final report showing every issue closed.</p></details>
         <details><summary>Can the report be used for compliance?</summary><p>Yes. Reports map findings to OWASP, CVSS and the regulatory framework you need, ready for auditors.</p></details>
       </div>
